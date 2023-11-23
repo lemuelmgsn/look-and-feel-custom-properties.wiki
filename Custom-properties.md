@@ -1,5 +1,3 @@
-# Custom Properties
-
 Ik heb in mijn client website de custom properties toegepast. Ik heb ze zo toegepast dat je makkelijk de huisstijl kan overnemen van onze styleguide voor het b-RAIN project. Zo heb ik zoals je hieronder kunt zien de primaire kleuren gezet en meerdere button kleuren/stijlen.
 
 https://github.com/lemuelmgsn/the-client-website/blob/1504411e251d718a49aafd24b3c828946e3ce9a4/styles/styles.css#L1-L21.
