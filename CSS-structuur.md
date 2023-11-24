@@ -4,6 +4,7 @@ https://github.com/lemuelmgsn/we-love-web-notes/blob/ffef8cc35144d29aa933f60ca25
 
 Voorbeeld:
 
+```
 /*  -----------------------------------------------HEADINGS--------------------------------------- */
 h1{
     text-align: center;
@@ -50,4 +51,4 @@ h6{
     font-weight: bold;
     font-size: 20px;
 }
-
+```
